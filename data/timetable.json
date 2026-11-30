@@ -1642,9 +1642,9 @@
    "date": "2026-12-02",
    "start": "14:30",
    "end": "16:00",
-   "room": "205 · Valdemāra iela 161",
-   "status": 1,
-   "state": "Live",
+   "room": "Room TBA",
+   "status": 3,
+   "state": "Cancelled",
    "id": "lu|Law|2026-12-02|1"
   },
   {
@@ -1655,9 +1655,9 @@
    "date": "2026-12-02",
    "start": "16:30",
    "end": "18:00",
-   "room": "205 · Valdemāra iela 161",
-   "status": 1,
-   "state": "Live",
+   "room": "Room TBA",
+   "status": 3,
+   "state": "Cancelled",
    "id": "lu|Law|2026-12-02|2"
   },
   {
@@ -1778,7 +1778,7 @@
    "date": "2026-12-08",
    "start": "14:30",
    "end": "16:00",
-   "room": "201 · Valdemāra iela 161",
+   "room": "Online",
    "status": 1,
    "state": "Live",
    "id": "lu|Online Financial Services|2026-12-08|1"
@@ -1791,7 +1791,7 @@
    "date": "2026-12-08",
    "start": "16:30",
    "end": "18:00",
-   "room": "201 · Valdemāra iela 161",
+   "room": "Online",
    "status": 1,
    "state": "Live",
    "id": "lu|Online Financial Services|2026-12-08|2"
@@ -1804,7 +1804,7 @@
    "date": "2026-12-09",
    "start": "08:30",
    "end": "10:00",
-   "room": "501 · Valdemāra iela 161",
+   "room": "Online",
    "status": 1,
    "state": "Live",
    "id": "lu|Online Financial Services|2026-12-09|1"
@@ -1817,7 +1817,7 @@
    "date": "2026-12-09",
    "start": "10:30",
    "end": "12:00",
-   "room": "501 · Valdemāra iela 161",
+   "room": "Online",
    "status": 1,
    "state": "Live",
    "id": "lu|Online Financial Services|2026-12-09|2"
@@ -1952,7 +1952,7 @@
    "date": "2026-12-15",
    "start": "14:30",
    "end": "16:00",
-   "room": "201 · Valdemāra iela 161",
+   "room": "Online",
    "status": 1,
    "state": "Live",
    "id": "lu|Online Financial Services|2026-12-15|1"
@@ -1965,7 +1965,7 @@
    "date": "2026-12-15",
    "start": "16:30",
    "end": "18:00",
-   "room": "201 · Valdemāra iela 161",
+   "room": "Online",
    "status": 1,
    "state": "Live",
    "id": "lu|Online Financial Services|2026-12-15|2"
@@ -1978,7 +1978,7 @@
    "date": "2026-12-16",
    "start": "08:30",
    "end": "10:00",
-   "room": "501 · Valdemāra iela 161",
+   "room": "Online",
    "status": 1,
    "state": "Live",
    "id": "lu|Online Financial Services|2026-12-16|1"
@@ -1991,7 +1991,7 @@
    "date": "2026-12-16",
    "start": "10:30",
    "end": "12:00",
-   "room": "501 · Valdemāra iela 161",
+   "room": "Online",
    "status": 1,
    "state": "Live",
    "id": "lu|Online Financial Services|2026-12-16|2"
@@ -2187,7 +2187,7 @@
   {
    "src": "LU",
    "subject": "Law",
-   "type": "Course examination",
+   "type": "Lecture",
    "lecturer": "Viktorija Soņeca",
    "date": "2027-01-06",
    "start": "14:30",
@@ -2200,7 +2200,7 @@
   {
    "src": "LU",
    "subject": "Law",
-   "type": "Course examination",
+   "type": "Lecture",
    "lecturer": "Viktorija Soņeca",
    "date": "2027-01-06",
    "start": "16:30",
@@ -2301,7 +2301,7 @@
  ],
  "meta": {
   "rtu_failed": false,
-  "last_check": "2026-11-30T02:44+02:00",
+  "last_check": "2026-11-30T16:22+02:00",
   "lu_failed": false,
   "announced": "2026-11-30"
  }
