@@ -2095,6 +2095,18 @@
    "status": 1
   },
   {
+   "id": "rtu-1858863",
+   "src": "RTU",
+   "subject": "Programming Languages",
+   "type": "Ex.",
+   "lecturer": "Ē.Masaļskis",
+   "date": "2027-01-04",
+   "start": "08:15",
+   "end": "09:50",
+   "room": "Zun. 8-302",
+   "status": 1
+  },
+  {
    "id": "rtu-1762621",
    "src": "RTU",
    "subject": "Programming Languages",
@@ -2287,6 +2299,18 @@
    "id": "lu|Online Financial Services|2027-01-13|2"
   },
   {
+   "id": "rtu-1858866",
+   "src": "RTU",
+   "subject": "add. Programming Languages",
+   "type": "Ex.",
+   "lecturer": "Ē.Masaļskis",
+   "date": "2027-01-18",
+   "start": "08:15",
+   "end": "09:50",
+   "room": "Zun. 8-302",
+   "status": 1
+  },
+  {
    "id": "rtu-1762623",
    "src": "RTU",
    "subject": "Programming Languages",
@@ -2301,7 +2325,7 @@
  ],
  "meta": {
   "rtu_failed": false,
-  "last_check": "2026-12-07T10:57+02:00",
+  "last_check": "2026-12-08T01:14+02:00",
   "lu_failed": false,
   "announced": "2026-12-07"
  }
