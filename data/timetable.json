@@ -1871,18 +1871,6 @@
    "status": 1
   },
   {
-   "id": "rtu-1753680",
-   "src": "RTU",
-   "subject": "Operating Systems",
-   "type": "Lect.",
-   "lecturer": "A.Jurenoks",
-   "date": "2026-12-11",
-   "start": "12:30",
-   "end": "14:05",
-   "room": "Zun. 8-302",
-   "status": 1
-  },
-  {
    "id": "rtu-1853703",
    "src": "RTU",
    "subject": "Operating Systems",
@@ -2325,7 +2313,7 @@
  ],
  "meta": {
   "rtu_failed": false,
-  "last_check": "2026-12-10T20:55+02:00",
+  "last_check": "2026-12-11T13:07+02:00",
   "lu_failed": false,
   "announced": "2026-12-11"
  }
